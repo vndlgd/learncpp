@@ -1,3 +1,3 @@
 # learncpp
 
-My log of working through learncpp.com in C++
+My solutions to the exercises on learncpp.com.
